@@ -27,4 +27,4 @@ function gadd2() {
 function gadd3() {
     guest += 3
     document.getElementById("countGuest").textContent = guest
-}2
+}
